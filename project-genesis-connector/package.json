@@ -1,0 +1,14 @@
+{
+  "name": "project-genesis-connector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check api/health.js && node --check api/search.js && node --check api/databases/search.js && node --check api/duplicates/search.js && node --check api/conflicts/check.js && node --check api/pages/index.js && node --check api/pages/[page_id].js && node --check api/pages/[page_id]/blocks.js"
+  }
+}
+
