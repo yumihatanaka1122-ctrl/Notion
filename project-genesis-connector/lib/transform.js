@@ -44,7 +44,7 @@ export function normalisePage(page, database) {
     database,
     last_edited_time: page.last_edited_time,
     created_time: page.created_time,
-    raw_properties: page.properties
+    properties: page.properties
   };
 }
 
@@ -58,4 +58,3 @@ export function simpleSimilarity(a = '', b = '') {
   const overlap = [...words].filter((word) => other.has(word)).length;
   return overlap / Math.max(words.size, other.size);
 }
-
